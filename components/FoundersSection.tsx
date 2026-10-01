@@ -65,9 +65,9 @@ export function FoundersSection() {
           <FounderCard
             photoSrc="/team/angie-vargas.png"
             name="Angie Vargas"
-            role="Especialista en Neurodesarrollo · Mamá · Cofundadora de Andawanda"
+            role="Licenciada en Pedagogía Infantil · Magister en Psicopedagogía · Mamá · Cofundadora de Andawanda"
             bio="Mamá de una niña de 6 años, acompaña a las familias desde la gestación
-            hasta la primera infancia, con trabajo clínico en atención, memoria,
+            hasta la primera infancia, brindando herramientas en atención, memoria,
             regulación emocional y crianza consciente para fortalecer el desarrollo
             integral del niño."
             tags={["Neurodesarrollo", "Primera infancia 0-5", "Acompañamiento familiar"]}
