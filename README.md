@@ -60,6 +60,8 @@ components/
   Button.tsx             → Botón "chunky" reutilizable
   AuthForm.tsx            → Formulario compartido registro/login
   AuthLayout.tsx          → Layout decorativo de las páginas de auth
+  FounderSection.tsx      → Sección "Quién está detrás de Andawanda" de la landing
+  WaveDivider.tsx         → Separador ondulado entre secciones
 lib/supabase/
   client.ts              → Cliente Supabase para el navegador
   server.ts              → Cliente Supabase para Server Components/Actions
@@ -67,7 +69,10 @@ lib/supabase/
 middleware.ts            → Middleware raíz de Next.js
 public/
   logo.svg               → Logo vectorial completo
-  mascot-hero.png        → Ilustración de la mascota para el hero
+  mascot-hero-card.png   → Ilustración de la mascota para el hero
+  mascot-logo.png        → Mascota usada en el logo
+  team/
+    erika-contreras.png  → Foto de la fundadora
 ```
 
 ## Paleta de marca
@@ -83,3 +88,8 @@ public/
 
 Tipografías: **Fredoka** (títulos, `font-display`) y **Baloo 2** (cuerpo,
 `font-body`), ambas redondeadas y pensadas para lectura infantil.
+
+## Autora
+
+Andawanda es un proyecto fundado, diseñado y desarrollado por
+**Erika Julieth Contreras**, Ingeniera de Software.

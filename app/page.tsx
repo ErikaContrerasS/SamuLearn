@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 import { Logo } from "@/components/Logo";
 import { Button } from "@/components/Button";
-import { FoundersSection } from "@/components/FoundersSection";
+import { FounderSection } from "@/components/FounderSection";
 import { WaveDivider } from "@/components/WaveDivider";
 
 export default function HomePage() {
@@ -22,7 +22,7 @@ export default function HomePage() {
       <Header />
       <Hero />
       <Features />
-      <FoundersSection />
+      <FounderSection />
       <ParentsSection />
       <FinalCta />
       <Footer />
